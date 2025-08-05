@@ -1,0 +1,17 @@
+1.what is mlflow ?
+A.MLflow is an open-source platform that manages the machine learning lifecycle, from experimentation to deployment
+
+tracking the metrics of an model and modifying the paramters for optimize results
+
+
+//------------------------------------------------------------------------------------------
+
+2. what is dagsHub ?
+
+A. it is a platform for data scientists and machine learning engineers to version 
+and sync their data, models, experiments and code.
+
+create a repo in github and initialize the repo into dagsHub Dash board 
+it monitors data version control, data pipeline, model training pipeline, models architecture
+
+helps in monioring the experiments for comparing the best model 
